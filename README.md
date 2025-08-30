@@ -1,6 +1,7 @@
 # 💸 Expense Tracker
 
-Expense Tracker is a comprehensive full-stack web application crafted to empower users in managing their personal finances with ease and clarity. Effortlessly record your income and expenses, visualize your financial journey, and gain actionable insights into your spending habits. The app features a sleek, modern interface and a robust backend for a seamless and secure experience.
+Expense Tracker is a comprehensive full-stack web application crafted to empower users in managing their personal finances with ease and clarity. Effortlessly record your income and expenses, visualize your financial journey, and gain actionable insights into your spending habits. The app features a sleek, modern interface and a robust backend for a seamless and secure experience. Applied analytics and visualization techniques to support data-driven decision-making, bridging technical development with practical financial planning
+
 
 ---
 
@@ -119,3 +120,4 @@ This project is intended for educational and personal use.
 ---
 
 **Developed with ❤️ using React, Node.js, and MongoDB. Manage your money, master your future!**
+
